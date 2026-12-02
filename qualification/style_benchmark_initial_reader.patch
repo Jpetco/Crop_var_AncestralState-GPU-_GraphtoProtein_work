@@ -1,0 +1,25 @@
+--- qualification/style_benchmark.py
++++ qualification/style_benchmark.py
+@@ -28,7 +28,7 @@
+ 
+ 
+ def validate(left, right):
+-    a, b = (pq.ParquetFile(f, pre_buffer=False) for f in (left, right))
++    a, b = (pq.ParquetFile(f) for f in (left, right))
+     if a.schema_arrow != b.schema_arrow or a.num_row_groups != b.num_row_groups:
+         raise ValueError('Parquet schema or row group count changed')
+     if any(a.metadata.row_group(i).num_rows != b.metadata.row_group(i).num_rows
+@@ -48,11 +48,8 @@
+     rows = null_pos = nan_values = 0
+     worst_error = 0.0
+     batch_size = max(1, min(8192, 65536 // nodes))
+-    def blocks(file):
+-        for index in range(file.num_row_groups):
+-            yield from file.iter_batches(batch_size=batch_size, row_groups=[index], use_threads=False)
+-
+-    for x, y in zip(blocks(a), blocks(b), strict=True):
++    for x, y in zip(a.iter_batches(batch_size=batch_size, use_threads=False),
++                    b.iter_batches(batch_size=batch_size, use_threads=False), strict=True):
+         if not all(x.column(k).equals(y.column(k)) for k in [0, 1, 2, 4]):
+             raise ValueError(f'Site coordinates, observation bytes, null mask or status differ at {rows}')
+         if not np.array_equal(y[0].to_numpy(), np.arange(rows + 1, rows + len(y) + 1)):

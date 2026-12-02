@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fastestsfs-mini"
+version = "0.4.1"
+description = "Prepared-input population and phylogenetic ancestral-state inference"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE", "COPYING", "NOTICE.md", "THIRD_PARTY_NOTICES.md"]
+dependencies = ["numpy>=1.24", "pysam>=0.22", "biopython>=1.88", "pyarrow>=12"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "scipy>=1.10"]
+benchmark = ["threadpoolctl>=3"]
+
+[project.scripts]
+fastestsfs = "est_sfs_accel.cli:main"
+
+[tool.setuptools]
+packages = ["est_sfs_accel"]
+
+[tool.setuptools.data-files]
+"share/fastestsfs" = ["CITATION.cff", "REFERENCES.bib", "METHODS.md", "NOTICE.md", "THIRD_PARTY_NOTICES.md"]

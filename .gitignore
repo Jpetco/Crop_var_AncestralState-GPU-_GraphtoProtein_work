@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.DS_Store
+.pytest_cache/
+.venv/
+*.so
+*.dylib
+est_sfs_accel/bin/

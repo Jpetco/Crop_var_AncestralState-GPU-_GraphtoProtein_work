@@ -1,0 +1,36 @@
+{
+  "name": "est-sfs",
+  "version": "2.04",
+  "release_date": "2022-05-12",
+  "release_type": "SourceForge tarball; no Git revision supplied",
+  "url": "https://downloads.sourceforge.net/project/est-usfs/est-sfs-release-2.04.tar.gz",
+  "sha256": "27cb250a981eb7bab3b1b795eda86de00a364716ec95516fa01978a6007e797d",
+  "bytes": 144006,
+  "license_notice_location": "est-sfs-documentation.pdf, page 1, License and disclaimer",
+  "license": "GNU General Public License; upstream does not specify version",
+  "citation": "Keightley and Jackson (2018), Genetics 209:897\u2013906",
+  "doi": "10.1534/genetics.118.301120",
+  "upstream_makefile_cc": "gcc",
+  "upstream_makefile_flags": "-lm -lgsl -lgslcblas -O4",
+  "build_tested": {
+    "architecture": "x86_64-linux-gnu",
+    "gcc": "14.2.0",
+    "gsl": "2.8",
+    "unmodified_native_sha256": "e3d812dd435b3c36368f5b4b0f227a8b37c4d5e5f1c6a20dda85ffaca71c2ac8",
+    "bss_bytes": 840301768
+  },
+  "bioconda_recipe_commit": "c7b640b9f1b3ae614b12f3fc36822c0630cb8b17",
+  "archive_member_sha256": {
+    "Makefile": "1db4742ebee58b35487f1c4b0f769b6e6a7204a8ce859631a964468fc3d18625",
+    "README": "9925b63af48c399e5fc56b7f7f047729b789e9f807f015c64b88ccb8d9cfa2ab",
+    "TEST-DATA.TXT": "8542c632a1562ddff759869368770e8e1a6f6f49d96d558fa7c774585397a636",
+    "config-JC.txt": "9353b892a5f4db7e3cdfe97954caa67e3073884f8597eacb65ad0eeaa91873ae",
+    "config-kimura.txt": "16015594ce16631b7ddb3e5272670a4cdd29237f20aff9118fd07a7e95b9ceb5",
+    "config-rate6.txt": "e81e55ac9ec5ac4019e72ceef7aa79669e20f34b5700814cd7472f9e2e55c4b4",
+    "est-sfs-documentation.pdf": "924af6854995bf5d44e4516e4fd2e347b5a20543d24a6d7547dc48ffd4a664ee",
+    "est-sfs.c": "6daf279855b6ffc6fb3be1783b63658a191fee49d243e52e08f67cf6e88a23de",
+    "routine-library.c": "d645cb2b2445db2feee3b93f0c6f787a4895f6455ee0d265f9e3efcb922b98ae",
+    "routine-library.h": "20c92a0f3dec09ca184596b4b18d387c1086fd503489737d3c3bb0b54fbf45f6",
+    "seedfile.txt": "c0a68b49e445a9dae954b88ae289bf514743ba19adcbcb338f7207b2cf9391f8"
+  }
+}

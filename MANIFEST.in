@@ -1,0 +1,10 @@
+include README.md CITATION.cff REFERENCES.bib METHODS.md REPRODUCIBILITY.md
+include LICENSE COPYING NOTICE.md THIRD_PARTY_NOTICES.md
+recursive-include native *.py *.cc *.cpp *.h *.cu
+recursive-include reference *.tar.gz *.json
+graft examples
+graft qualification
+graft tests
+graft results
+graft docs
+global-exclude __pycache__ *.py[cod] *.so

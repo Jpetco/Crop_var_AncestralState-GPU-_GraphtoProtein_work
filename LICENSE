@@ -1,0 +1,16 @@
+FastESTSFS
+
+The original FastESTSFS software, build and qualification tools, and project
+documentation are free software. You may redistribute and modify them under
+the GNU General Public License as published by the Free Software Foundation,
+either version 3 of the License or, at your option, any later version.
+
+SPDX-License-Identifier: GPL-3.0-or-later
+
+FastESTSFS is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY, including the implied warranties of MERCHANTABILITY and FITNESS FOR
+A PARTICULAR PURPOSE. The complete GNU GPL version 3 is in COPYING.
+
+The original releases, notices, embedded font subsets and other third-party
+materials retain their respective terms. See NOTICE.md, THIRD_PARTY_NOTICES.md,
+and reference/provenance.json.
