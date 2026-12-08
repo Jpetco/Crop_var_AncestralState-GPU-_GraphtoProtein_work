@@ -1,6 +1,6 @@
 # FastESTSFS Mini 0.4.1
 
-FastESTSFS Mini calculates ancestral states from prepared inputs. It includes the validated population fitter and the native fixed-tree CPU/CUDA traversal from FastESTSFS 0.3.0. Use the [full 0.3.0 release]for population VCF/BCF preparation, MAF, downstream joins, archives and resumable workflow stages.
+FastESTSFS Mini calculates ancestral states from prepared inputs. It includes the validated population fitter and the native fixed-tree CPU/CUDA traversal from FastESTSFS 0.3.0. Use the [full 0.3.0 release] (below in files) for population VCF/BCF preparation, MAF, downstream joins, archives and resumable workflow stages.
 
 ## Install
 
